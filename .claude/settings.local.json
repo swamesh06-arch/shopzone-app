@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(ls node_modules/.bin/vite*)",
+      "Bash(npm list:*)",
+      "Bash(npx vite:*)",
+      "Bash(node:*)",
+      "Bash(pkill -f \"vite\")",
+      "Bash(taskkill //F //IM node.exe)"
+    ]
+  }
+}
